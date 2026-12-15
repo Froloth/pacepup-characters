@@ -1,0 +1,62 @@
+{
+  "characters" : [
+    {
+      "id" : "boksili",
+      "localizedNames" : {
+        "en" : "Boksili",
+        "ko" : "복실이"
+      },
+      "manifestPath" : "packs/boksili/character.json",
+      "name" : "Boksili",
+      "previewPath" : "packs/boksili/preview.png",
+      "tagline" : {
+        "en" : "Hardworking fluffy pup with a four-leaf clover bandana",
+        "ko" : "네잎클로버 스카프를 두른 성실한 복실 강아지"
+      }
+    },
+    {
+      "id" : "leo",
+      "localizedNames" : {
+        "en" : "Leo",
+        "ko" : "레오"
+      },
+      "manifestPath" : "packs/leo/character.json",
+      "name" : "Leo",
+      "previewPath" : "packs/leo/preview.png",
+      "tagline" : {
+        "en" : "Stoic golden cub with a star neckerchief",
+        "ko" : "별 스카프를 두른 듬직한 황금빛 아기 동물"
+      }
+    },
+    {
+      "id" : "pipo",
+      "localizedNames" : {
+        "en" : "Pipo",
+        "ko" : "피포"
+      },
+      "manifestPath" : "packs/pipo/character.json",
+      "name" : "Pipo",
+      "previewPath" : "packs/pipo/preview.png",
+      "tagline" : {
+        "en" : "Mint mini dino-seal pup in a sunny capelet",
+        "ko" : "노란 망토를 두른 민트빛 꼬마 공룡 물개"
+      }
+    },
+    {
+      "id" : "momo",
+      "localizedNames" : {
+        "en" : "Momo",
+        "ko" : "모모"
+      },
+      "manifestPath" : "packs/momo/character.json",
+      "name" : "Momo",
+      "previewPath" : "packs/momo/preview.png",
+      "tagline" : {
+        "en" : "Bouncy peach pup with a leafy sprout",
+        "ko" : "새싹을 단 발랄한 복숭아빛 강아지"
+      }
+    }
+  ],
+  "defaultCharacterID" : "boksili",
+  "schemaVersion" : 1
+}
