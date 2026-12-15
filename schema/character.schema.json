@@ -1,0 +1,288 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://froloth.dev/schemas/character-v1.json",
+  "title": "PacePup character pack v1",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "localizedNames": {
+      "type": "object",
+      "properties": {
+        "ko": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "ko",
+        "en"
+      ],
+      "additionalProperties": false
+    },
+    "tagline": {
+      "type": "object",
+      "properties": {
+        "ko": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "ko",
+        "en"
+      ],
+      "additionalProperties": false
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1
+    },
+    "palette": {
+      "type": "object",
+      "properties": {
+        "accentHex": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "feverTintHex": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        }
+      },
+      "required": [
+        "accentHex",
+        "feverTintHex"
+      ],
+      "additionalProperties": false
+    },
+    "desktop": {
+      "type": "object",
+      "properties": {
+        "canvasSize": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "const": 160
+            },
+            {
+              "const": 160
+            }
+          ],
+          "items": false,
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "defaultScale": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "footInsetBottomPx": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "facesRightByDefault": {
+          "type": "boolean"
+        },
+        "animations": {
+          "type": "object",
+          "properties": {
+            "idle": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+\\.png$"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "walk": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+\\.png$"
+              },
+              "minItems": 4,
+              "maxItems": 4
+            },
+            "run": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+\\.png$"
+              },
+              "minItems": 4,
+              "maxItems": 4
+            },
+            "sit": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+\\.png$"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "dangle": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+\\.png$"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "fever": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+\\.png$"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "happy": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+\\.png$"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            }
+          },
+          "required": [
+            "idle",
+            "walk",
+            "run",
+            "sit",
+            "dangle",
+            "fever",
+            "happy"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "canvasSize",
+        "defaultScale",
+        "footInsetBottomPx",
+        "facesRightByDefault",
+        "animations"
+      ],
+      "additionalProperties": false
+    },
+    "menuBar": {
+      "type": "object",
+      "properties": {
+        "canvasSize": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "const": 44
+            },
+            {
+              "const": 36
+            }
+          ],
+          "items": false,
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "pointSize": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "const": 22
+            },
+            {
+              "const": 18
+            }
+          ],
+          "items": false,
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "colorFrames": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+\\.png$"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "feverFrames": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+\\.png$"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "templateFrames": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+\\.png$"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "sleepingTemplateFrame": {
+          "type": "string",
+          "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+\\.png$"
+        }
+      },
+      "required": [
+        "canvasSize",
+        "pointSize",
+        "colorFrames",
+        "feverFrames",
+        "templateFrames",
+        "sleepingTemplateFrame"
+      ],
+      "additionalProperties": false
+    },
+    "preview": {
+      "type": "string",
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+\\.png$"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "localizedNames",
+    "tagline",
+    "author",
+    "license",
+    "palette",
+    "desktop",
+    "menuBar",
+    "preview"
+  ],
+  "additionalProperties": false
+}
