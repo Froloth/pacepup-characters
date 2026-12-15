@@ -1,0 +1,93 @@
+{
+  "author" : "Froloth",
+  "desktop" : {
+    "animations" : {
+      "dangle" : [
+        "desktop/dangle_0.png",
+        "desktop/dangle_1.png"
+      ],
+      "fever" : [
+        "desktop/fever_0.png",
+        "desktop/fever_1.png",
+        "desktop/fever_2.png"
+      ],
+      "happy" : [
+        "desktop/happy_0.png",
+        "desktop/happy_1.png"
+      ],
+      "idle" : [
+        "desktop/idle_0.png",
+        "desktop/idle_1.png"
+      ],
+      "run" : [
+        "desktop/run_0.png",
+        "desktop/run_1.png",
+        "desktop/run_2.png",
+        "desktop/run_3.png"
+      ],
+      "sit" : [
+        "desktop/sit_0.png",
+        "desktop/sit_1.png"
+      ],
+      "walk" : [
+        "desktop/walk_0.png",
+        "desktop/walk_1.png",
+        "desktop/walk_2.png",
+        "desktop/walk_3.png"
+      ]
+    },
+    "canvasSize" : [
+      160,
+      160
+    ],
+    "defaultScale" : 0.57999999999999996,
+    "facesRightByDefault" : true,
+    "footInsetBottomPx" : 10
+  },
+  "id" : "boksili",
+  "license" : "CC-BY-4.0",
+  "localizedNames" : {
+    "en" : "Boksili",
+    "ko" : "복실이"
+  },
+  "menuBar" : {
+    "canvasSize" : [
+      44,
+      36
+    ],
+    "colorFrames" : [
+      "menubar/color_run_0.png",
+      "menubar/color_run_1.png",
+      "menubar/color_run_2.png",
+      "menubar/color_run_3.png"
+    ],
+    "feverFrames" : [
+      "menubar/fever_run_0.png",
+      "menubar/fever_run_1.png",
+      "menubar/fever_run_2.png",
+      "menubar/fever_run_3.png"
+    ],
+    "pointSize" : [
+      22,
+      18
+    ],
+    "sleepingTemplateFrame" : "menubar/template_sit.png",
+    "templateFrames" : [
+      "menubar/template_run_0.png",
+      "menubar/template_run_1.png",
+      "menubar/template_run_2.png",
+      "menubar/template_run_3.png"
+    ]
+  },
+  "name" : "Boksili",
+  "palette" : {
+    "accentHex" : "#34D399",
+    "feverTintHex" : "#EF4444"
+  },
+  "preview" : "preview.png",
+  "schemaVersion" : 1,
+  "tagline" : {
+    "en" : "Hardworking fluffy pup with a four-leaf clover bandana",
+    "ko" : "네잎클로버 스카프를 두른 성실한 복실 강아지"
+  }
+}
